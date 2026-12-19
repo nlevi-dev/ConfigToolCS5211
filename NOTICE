@@ -1,0 +1,24 @@
+CS5211 Config Tool
+Copyright 2026 Levente Zsolt Nagy (original contributions)
+
+This unofficial port is based on the CS5211 E2PROM Generation Tool V2.6
+(CS5211_E2P_Gen_V2.6.exe). The executable's copyright notice reads
+"Copyright © 2019" and names no individual author or copyright holder.
+
+ASL Xiamen Technology Co., Ltd. lists the CS5211 in its catalogue.
+The chip documentation also uses the Capstone name. Neither ASL nor
+Capstone sponsors or endorses this project.
+
+The MIT-0 grant in LICENSE covers only Levente Zsolt Nagy's original
+contributions. Rights in the vendor software, firmware and documentation
+remain with their respective owners. MIT-0 grants no permission to
+redistribute or sublicense their protected material.
+
+For rights questions, contact nagyleventezsolt@gmail.com.
+
+This application uses Qt 5 Core, Gui and Widgets under the GNU Lesser
+General Public License version 3 (LGPLv3). Qt is copyright The Qt Company
+Ltd. and other contributors. You may modify and replace Qt and reverse
+engineer the application to debug those modifications.
+
+See LICENSES/LGPL-3.0.txt, LICENSES/GPL-3.0.txt and README.md.
